@@ -566,6 +566,23 @@ section { padding: 5rem 0; }
 }
 .tl-org { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.5rem; }
 .tl-desc { font-size: 0.875rem; color: var(--muted); line-height: 1.6; }
+.timeline-item[hidden] { display: none; }
+.cert-more-btn {
+  margin-top: 0.5rem;
+  margin-left: calc(20px + 1.2rem);
+  background: transparent;
+  border: 1.5px solid var(--gold);
+  color: var(--navy);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.cert-more-btn:hover { background: var(--gold); color: var(--white); }
 
 /* =========================================
    CERTIFICATES SECTION
@@ -961,6 +978,7 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
   <ul class="nav-links" id="nav-links">
     <li><a href="#hero">Home</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#resume">Resume</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -979,7 +997,7 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
   </div>
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="hero-tag">Data Scientist</div>
+      <div class="hero-tag">AI Engineer</div>
       <h1 class="hero-name">I'm<br/><em>Muneeza</em><br/>Mehboob.</h1>
       <div class="hero-typing-wrap">
         Specializing in <span id="typing-text"></span>
@@ -1007,7 +1025,7 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
             <div class="stat-label">Silver Medal</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">9+</div>
+            <div class="stat-num">10+</div>
             <div class="stat-label">Projects</div>
           </div>
         </div>
@@ -1034,20 +1052,20 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
         <div class="section-label">About Me</div>
         <h2 class="section-title">Building Intelligent<br/><em>Data Solutions</em></h2>
         <div class="divider"></div>
-        <p>Hi there! I'm Muneeza, a Data Scientist with a strong interest in machine learning and deep learning. With Bachelor of Data Science, I bring both academic excellence and hands-on experience.</p>
+        <p>Hi there! I'm Muneeza, an AI Engineer with a strong interest in machine learning, deep learning and agentic AI. With Bachelor of Data Science, I bring both academic excellence and hands-on experience.</p>
         <p>Through hands-on projects and self-directed learning, I explore the intricacies of data science and machine learning — from manipulating datasets and extracting valuable information to crafting compelling visualizations and building advanced ML models.</p>
 
         <div class="skills-block">
           <h4>Technical Expertise</h4>
           <ul class="skill-list">
             <li><strong>Languages:</strong> Python, SQL</li>
-            <li><strong>Tools & Tech:</strong> Power BI, Jupyter, Excel, GitHub, Streamlit, Gradio</li>
+            <li><strong>Tools & Tech:</strong> Power BI, Jupyter, Excel, Git, GitHub, Streamlit, Gradio, FastAPI</li>
             <li><strong>Visualization:</strong> Matplotlib, Seaborn, Plotly</li>
             <li><strong>ML & DS:</strong> Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch</li>
             <li><strong>Deep Learning:</strong> ANN, CNN, RNN, LSTM, GRU, Transformers</li>
             <li><strong>NLP:</strong> NLTK, TF-IDF, Bag of Words, Text Preprocessing</li>
-            <li><strong>Data Analysis:</strong> EDA, Feature Engineering, Data Cleaning</li>
-            <li><strong>Statistics:</strong> Statistical Analysis, Hypothesis Testing</li>
+            <li><strong>LLMs & Gen AI:</strong> LangChain, LangGraph, Agentic AI, Generative AI, RAG, Prompt Engineering</li>
+            <li><strong>Data Analysis:</strong> EDA, Statistical Analysis, Hypothesis Testing, Feature Engineering, Data Cleaning</li>
           </ul>
         </div>
       </div>
@@ -1055,7 +1073,7 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
       <div class="about-right reveal">
         <div class="info-card">
           <h4>🎓 Academic Background</h4>
-          <p>Bachelor of Data Science (CGPA: 3.96) from MNS University of Agriculture, Multan. Currently pursuing MPhil in Artificial Intelligence at University of the Punjab (Started Sep 2025).</p>
+          <p>Currently pursuing MPhil in Artificial Intelligence at University of the Punjab (Started Sep 2025). Previously completed Bachelor of Data Science (CGPA: 3.96) from MNS University of Agriculture, Multan.</p>
         </div>
         <div class="info-card">
           <h4>🏅 Silver Medalist</h4>
@@ -1070,7 +1088,7 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
           <p>Punjab, Pakistan &nbsp;·&nbsp; Available for remote collaboration worldwide.</p>
         </div>
         <div style="margin-top:1rem;">
-          <a href="https://drive.google.com/file/d/1cY-Yz9Cr80zLqV6CWg1ipiXRzZRckaKa/view?usp=sharing" class="btn-primary" target="_blank" style="display:inline-block;">Download CV →</a>
+          <a href="https://drive.google.com/file/d/1tjv5iUUuXTxz9EIFGqtn2aLMn2gwnWcT/view?usp=sharing" class="btn-primary" target="_blank" style="display:inline-block;">Download CV →</a>
         </div>
       </div>
     </div>
@@ -1098,6 +1116,34 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
   </div>
 </section> -->
 
+<!-- =================== EXPERIENCE =================== -->
+<section id="experience" style="background:var(--white);">
+  <div class="container">
+    <div class="section-label reveal">Career</div>
+    <h2 class="section-title reveal">Work <em>Experience</em></h2>
+    <div class="divider reveal" style="margin-bottom:2.5rem;"></div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="tl-date">5-Month Internship</div>
+          <div class="tl-title">AI Engineer Intern</div>
+          <div class="tl-org">QTO House (CMIT Internship)</div>
+          <div class="tl-desc">
+            <ul style="margin:0.5rem 0 0 1.1rem; display:flex; flex-direction:column; gap:0.4rem;">
+              <li>Developed AI chatbots using LangChain and LangGraph, designing agent workflows and conversation flows.</li>
+              <li>Configured and customized OpenCode setups for AI-assisted development workflows.</li>
+              <li>Built a recommendation system for the company's public-facing websites.</li>
+              <li>Automated internal tools and repetitive workflows to improve team efficiency.</li>
+              <li>Worked with Git for version control and virtual machines (VMs) for development and deployment environments.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- =================== RESUME =================== -->
 <section id="resume">
   <div class="container">
@@ -1105,8 +1151,8 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
       <div>
         <div class="section-label">Qualifications</div>
         <h2 class="section-title">Education & Certificates</h2>
-        <div class="divider" style="margin-bottom:0;"></div>
-     
+        <div class="divider" style="margin-bottom:2.5rem;"></div>
+
 
     <div class="resume-grid reveal">
       <!-- Education -->
@@ -1152,17 +1198,17 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <div class="tl-date">Great Learning</div>
-              <div class="tl-title">Data Mining</div>
-              <div class="tl-desc">Classification, clustering, association and anomaly detection from large datasets.</div>
+              <div class="tl-date">Coursera</div>
+              <div class="tl-title">Google AI Essentials</div>
+              <div class="tl-desc">Foundations of generative AI, practical AI tools, and responsible AI use in everyday work.</div>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <div class="tl-date">Simplilearn</div>
-              <div class="tl-title">Statistics for Data Science</div>
-              <div class="tl-desc">Probability, hypothesis testing, and regression analysis for data science applications.</div>
+              <div class="tl-date">Great Learning</div>
+              <div class="tl-title">Data Mining</div>
+              <div class="tl-desc">Classification, clustering, association and anomaly detection from large datasets.</div>
             </div>
           </div>
           <div class="timeline-item">
@@ -1176,20 +1222,30 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <div class="tl-date">Great Learning</div>
-              <div class="tl-title">Machine Learning Algorithms</div>
-              <div class="tl-desc">Practical skills across various ML techniques and real-world problem solving.</div>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
               <div class="tl-date">Simplilearn</div>
               <div class="tl-title">Image Recognition using ML</div>
               <div class="tl-desc">Object classification and image analysis using machine learning models.</div>
             </div>
           </div>
+          <div class="timeline-item cert-extra" hidden>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="tl-date">Simplilearn</div>
+              <div class="tl-title">Statistics for Data Science</div>
+              <div class="tl-desc">Probability, hypothesis testing, and regression analysis for data science applications.</div>
+            </div>
+          </div>
+          <div class="timeline-item cert-extra" hidden>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="tl-date">Great Learning</div>
+              <div class="tl-title">Machine Learning Algorithms</div>
+              <div class="tl-desc">Practical skills across various ML techniques and real-world problem solving.</div>
+            </div>
+          </div>
         </div>
+        <button type="button" id="cert-more" class="cert-more-btn" aria-expanded="false"
+          onclick="var e=document.querySelectorAll('.cert-extra'),o=this.getAttribute('aria-expanded')!=='true';e.forEach(function(x){x.hidden=!o;});this.setAttribute('aria-expanded',o);this.textContent=o?'Show less ↑':'More ↓';">More ↓</button>
       </div>
     </div>
   </div>
@@ -1231,6 +1287,28 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
 
     <!-- Project Grid -->
     <div class="projects-grid">
+
+      <!-- CARD 0 — CareerPilot AI -->
+      <div class="project-card reveal">
+        <div class="proj-img" style="width:100%; overflow:hidden; border-radius:8px 8px 0 0;">
+          <img src="images/9.png" alt="CareerPilot AI"
+            onerror="this.style.background='#FFFFFF'; this.style.minHeight='160px';"/>
+        </div>
+        <div class="proj-body">
+          <h4>CareerPilot AI: Job Matching and CV Tailoring Platform</h4>
+          <p>Built a local web app that automatically collects jobs from 6 public sources on a schedule, removes duplicates, and ranks jobs with an explainable score that shows matched skills, missing skills and the CV line behind each match.</p>
+          <p>Developed a CV parser for PDFs, including two-column layouts, that turns a CV into facts the user confirms, and uses only confirmed facts to tailor a CV and draft a cover letter for each job.</p>
+          <p>Enforced honesty in code: any line or skill not found in confirmed facts blocks the download, and an application can only be marked applied after the user approves it. Covered by 148 automated tests.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">SQLite</span>
+            <span class="tech-tag">PyMuPDF</span>
+            <span class="tech-tag">APScheduler</span>
+          </div>
+          <a href="https://github.com/Muneeza4/CareerPilot-AI" class="proj-link" target="_blank">View Project</a>
+        </div>
+      </div>
 
       <!-- CARD 1 — GAN Super Resolution -->
       <div class="project-card reveal">
@@ -1354,7 +1432,7 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
         </div>
       </div>
 
-      <!-- CARD 8 — Supermarket Sales -->
+      <!-- CARD 8 — Supermarket Sales (hidden)
       <div class="project-card reveal">
         <div class="proj-img" style="width:100%; overflow:hidden; border-radius:8px 8px 0 0;">
           <img src="images/proj_4.png" alt="Supermarket Sales Analysis"
@@ -1368,6 +1446,7 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
           <a href="https://github.com/Muneeza4/Super_Market_Sales_Analysis_Power-Bi-Project" class="proj-link" target="_blank">View Project</a>
         </div>
       </div>
+      -->
 
       <!-- CARD 9 — Credit Card Dashboard -->
       <div class="project-card reveal">
