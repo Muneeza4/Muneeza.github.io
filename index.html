@@ -567,6 +567,10 @@ section { padding: 5rem 0; }
 .tl-org { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.5rem; }
 .tl-desc { font-size: 0.875rem; color: var(--muted); line-height: 1.6; }
 .timeline-item[hidden] { display: none; }
+.cert-link { display: block; color: inherit; }
+.cert-link .cert-arrow { color: var(--gold); font-size: 0.85em; opacity: 0; transition: opacity 0.2s; }
+.cert-link:hover .tl-title { color: var(--gold); }
+.cert-link:hover .cert-arrow { opacity: 1; }
 .cert-more-btn {
   margin-top: 0.5rem;
   margin-left: calc(20px + 1.2rem);
@@ -1197,51 +1201,83 @@ footer em { color: var(--navy); font-style: normal; font-weight: 600; }
         <div class="timeline">
           <div class="timeline-item">
             <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <div class="tl-date">Coursera</div>
-              <div class="tl-title">Google AI Essentials</div>
-              <div class="tl-desc">Foundations of generative AI, practical AI tools, and responsible AI use in everyday work.</div>
-            </div>
+            <a class="timeline-content cert-link" href="https://www.linkedin.com/in/muneeza-mehboob/overlay/Certifications/104112221/treasury/?profileId=ACoAAEkO_moBADfobS-kAnKm04vRr-GEb3kZ9jA" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Coursera · Oct 2026</div>
+              <div class="tl-title">Google AI Essentials <span class="cert-arrow">↗</span></div>
+              <div class="tl-desc">Practical skills in AI, generative AI, prompt engineering, responsible AI, and AI-powered productivity.</div>
+            </a>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <div class="tl-date">Great Learning</div>
-              <div class="tl-title">Data Mining</div>
+            <a class="timeline-content cert-link" href="https://courses.analyticsvidhya.com/certificates/mst4okgfim" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Analytics Vidhya · Aug 2025</div>
+              <div class="tl-title">Introduction to Transformers and Attention Mechanism <span class="cert-arrow">↗</span></div>
+              <div class="tl-desc">Transformer architecture and attention mechanism fundamentals for large language models.</div>
+            </a>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <a class="timeline-content cert-link" href="https://www.kaggle.com/learn/certification/muneeza3/computer-vision" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Kaggle · Aug 2025</div>
+              <div class="tl-title">Computer Vision <span class="cert-arrow">↗</span></div>
+              <div class="tl-desc">Convolutional networks, image classification and visual analysis with deep learning.</div>
+            </a>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <a class="timeline-content cert-link" href="https://www.mygreatlearning.com/certificate/YPQCOITB" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Great Learning · Jul 2024</div>
+              <div class="tl-title">Data Mining <span class="cert-arrow">↗</span></div>
               <div class="tl-desc">Classification, clustering, association and anomaly detection from large datasets.</div>
-            </div>
+            </a>
           </div>
-          <div class="timeline-item">
+          <div class="timeline-item cert-extra" hidden>
             <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <div class="tl-date">Kaggle</div>
-              <div class="tl-title">Python & Computer Vision</div>
-              <div class="tl-desc">Python fundamentals and AI-driven visual analysis including object detection.</div>
-            </div>
+            <a class="timeline-content cert-link" href="https://www.linkedin.com/in/muneeza-mehboob/overlay/Certifications/2082013092/treasury?profileId=ACoAAEkO_moBADfobS-kAnKm04vRr-GEb3kZ9jA" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Kaggle · Jul 2024</div>
+              <div class="tl-title">Intro to Machine Learning <span class="cert-arrow">↗</span></div>
+              <div class="tl-desc">Core machine learning concepts, model building and validation.</div>
+            </a>
           </div>
-          <div class="timeline-item">
+          <div class="timeline-item cert-extra" hidden>
             <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <div class="tl-date">Simplilearn</div>
-              <div class="tl-title">Image Recognition using ML</div>
+            <a class="timeline-content cert-link" href="https://www.linkedin.com/in/muneeza-mehboob/overlay/Certifications/2081403542/treasury?profileId=ACoAAEkO_moBADfobS-kAnKm04vRr-GEb3kZ9jA" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Simplilearn · Nov 2024</div>
+              <div class="tl-title">Image Recognition using Machine Learning <span class="cert-arrow">↗</span></div>
               <div class="tl-desc">Object classification and image analysis using machine learning models.</div>
-            </div>
+            </a>
           </div>
           <div class="timeline-item cert-extra" hidden>
             <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <div class="tl-date">Simplilearn</div>
-              <div class="tl-title">Statistics for Data Science</div>
-              <div class="tl-desc">Probability, hypothesis testing, and regression analysis for data science applications.</div>
-            </div>
-          </div>
-          <div class="timeline-item cert-extra" hidden>
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <div class="tl-date">Great Learning</div>
-              <div class="tl-title">Machine Learning Algorithms</div>
+            <a class="timeline-content cert-link" href="https://www.mygreatlearning.com/certificate/BBDQJEYY" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Great Learning · Jul 2024</div>
+              <div class="tl-title">Machine Learning Algorithms <span class="cert-arrow">↗</span></div>
               <div class="tl-desc">Practical skills across various ML techniques and real-world problem solving.</div>
-            </div>
+            </a>
+          </div>
+          <div class="timeline-item cert-extra" hidden>
+            <div class="timeline-dot"></div>
+            <a class="timeline-content cert-link" href="https://www.linkedin.com/in/muneeza-mehboob/overlay/Certifications/561949186/treasury?profileId=ACoAAEkO_moBADfobS-kAnKm04vRr-GEb3kZ9jA" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Google Analytics for Business · Feb 2024</div>
+              <div class="tl-title">Google Analytics <span class="cert-arrow">↗</span></div>
+              <div class="tl-desc">Web analytics, data collection and reporting with Google Analytics.</div>
+            </a>
+          </div>
+          <div class="timeline-item cert-extra" hidden>
+            <div class="timeline-dot"></div>
+            <a class="timeline-content cert-link" href="https://www.linkedin.com/in/muneeza-mehboob/overlay/Certifications/561753741/treasury?profileId=ACoAAEkO_moBADfobS-kAnKm04vRr-GEb3kZ9jA" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Kaggle · Jul 2024</div>
+              <div class="tl-title">Python <span class="cert-arrow">↗</span></div>
+              <div class="tl-desc">Python programming fundamentals for data science.</div>
+            </a>
+          </div>
+          <div class="timeline-item cert-extra" hidden>
+            <div class="timeline-dot"></div>
+            <a class="timeline-content cert-link" href="https://www.linkedin.com/in/muneeza-mehboob/overlay/Certifications/561669350/treasury?profileId=ACoAAEkO_moBADfobS-kAnKm04vRr-GEb3kZ9jA" target="_blank" rel="noopener" title="View certificate">
+              <div class="tl-date">Simplilearn · May 2024</div>
+              <div class="tl-title">Statistics Course <span class="cert-arrow">↗</span></div>
+              <div class="tl-desc">Probability, hypothesis testing, and regression analysis for data science applications.</div>
+            </a>
           </div>
         </div>
         <button type="button" id="cert-more" class="cert-more-btn" aria-expanded="false"
